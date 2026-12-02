@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01 13:00:09.937959",
+  "generated_at": "2026-12-02 01:50:22.517073",
   "source": "ugatsdb (MoFPED Macro Data Portal, mepd.finance.go.ug)",
   "series": {
     "cpi": {
@@ -448,6 +448,10 @@
         {
           "date": "2026-09-01",
           "value": 143.8873
+        },
+        {
+          "date": "2026-10-01",
+          "value": 145.5182
         }
       ]
     },
